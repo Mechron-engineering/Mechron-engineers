@@ -26,6 +26,9 @@ export default function HomePage() {
       <section className="pt-36 md:pt-44 pb-16 px-6 md:px-12 w-full bg-surface">
         <div className="max-w-[1600px] mx-auto w-full">
           <div className="max-w-6xl mb-16 md:mb-24">
+            <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-electric block mb-6">
+              Mechron Engineers &middot; Mechanical, Oil &amp; Gas, BIM &amp; HVAC
+            </span>
             <h1 className="heading-hero font-serif font-light text-navy mb-10">
               <RevealLine delay={0.05}>Engineering the</RevealLine>
               <RevealLine delay={0.14}>Systems That Power</RevealLine>

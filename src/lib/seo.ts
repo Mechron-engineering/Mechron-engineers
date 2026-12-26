@@ -5,7 +5,9 @@ import {
   industriesServed,
 } from "@/data/siteContent";
 
-export const SITE_URL = "https://mechronengineers.com";
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
+  "https://www.mechronengineers.com";
 
 export function buildOrganizationGraph() {
   return {
