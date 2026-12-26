@@ -26,7 +26,8 @@ export interface IndustrySector {
 
 export const contactPlaceholders = {
   email: "info@mechronengineers.com",
-  phone: "+00 000 000 0000 (Replace with active office number)",
+  phone: "+91 98914 46181",
+  phoneHref: "tel:+919891446181",
   address: "Office Address Placeholder — City, Country",
   hours: "Monday – Friday, 08:30 – 17:30",
 };
@@ -522,6 +523,48 @@ export const portfolioFrameworkScopes = [
       "2D Shop & Working Drawings",
       "BMS & Commissioning Support",
     ],
+  },
+];
+
+export const engineeringFaqs = [
+  {
+    question: "What core engineering services does Mechron Engineers provide?",
+    answer:
+      "Mechron Engineers provides Mechanical Engineering, Oil & Gas Engineering, Fabrication & Industrial Works, Engineering Design, BIM Design, Scan-to-BIM, 2D Drafting, HVAC & Building Services, Piping Engineering, and BMS & Commissioning support across industrial and built-environment projects.",
+  },
+  {
+    question:
+      "Does Mechron Engineers deliver both MEP BIM Design and Scan-to-BIM modelling?",
+    answer:
+      "Yes. Mechron Engineers develops coordinated 3D Mechanical and MEP BIM models for clash resolution and documentation, alongside Scan-to-BIM services that convert laser scan point-cloud data into accurate existing-condition and as-built digital models.",
+  },
+  {
+    question:
+      "What 2D CAD drafting and technical drawing packages do you prepare?",
+    answer:
+      "Our 2D drafting scope covers mechanical drafting, HVAC ducting and piping layouts, process and utility piping drawings, fabrication drawing support, shop drawings, working drawings, as-built drawings, and ongoing technical drawing revisions.",
+  },
+  {
+    question:
+      "How does Mechron Engineers support HVAC, Building Services, and BMS Commissioning?",
+    answer:
+      "We carry out heating and cooling load calculations, ventilation, staircase and zone pressurisation, smoke extraction layouts, ducting and HVAC piping design, Building Management Systems (BMS) controls and equipment monitoring coordination, and testing & commissioning support.",
+  },
+  {
+    question:
+      "How does Mechron Engineers support Oil & Gas, Piping, and Fabrication projects?",
+    answer:
+      "For oil & gas and industrial facilities, we provide mechanical engineering support, piping routing and layout drawings, mechanical piping support coordination, fabrication drawing support, mechanical assembly coordination, technical documentation, and site execution support.",
+  },
+  {
+    question: "Which industries and sectors does Mechron Engineers serve?",
+    answer:
+      "Mechron Engineers serves Oil & Gas, Petrochemical, Industrial Manufacturing, Infrastructure, Commercial Buildings, Healthcare, Hospitality, and Residential Developments.",
+  },
+  {
+    question: "How can clients contact Mechron Engineers for a project enquiry?",
+    answer:
+      "You can reach Mechron Engineers directly by phone at +91 98914 46181, by email at info@mechronengineers.com, or by submitting project requirements, location details, and optional drawings or BOQ references via the Contact Us page.",
   },
 ];
 

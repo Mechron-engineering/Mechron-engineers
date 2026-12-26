@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
+import { buildOrganizationGraph, SITE_URL } from "@/lib/seo";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -19,32 +20,51 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mechronengineers.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default:
-      "Mechron Engineers | Mechanical, Oil & Gas, Fabrication & BIM Engineering",
+      "Mechron Engineers | Mechanical, Oil & Gas, Fabrication, BIM & HVAC Engineering",
     template: "%s | Mechron Engineers",
   },
   description:
-    "Mechron Engineers delivers mechanical engineering, industrial design, fabrication works, oil & gas engineering, BIM modelling, HVAC, piping, and BMS commissioning support.",
+    "Mechron Engineers delivers mechanical engineering, oil & gas engineering, industrial fabrication, engineering design, BIM & Scan-to-BIM modelling, 2D drafting, HVAC & building services, piping engineering, and BMS commissioning.",
   keywords: [
     "Mechron Engineers",
+    "mechronengineers.com",
     "Mechanical Engineering",
+    "Mechanical System Design",
+    "Industrial Engineering",
     "Oil and Gas Engineering",
-    "Industrial Fabrication",
-    "Engineering Design",
-    "BIM Design",
-    "Scan-to-BIM",
-    "2D Drafting",
-    "HVAC Engineering",
     "Piping Engineering",
+    "Piping Design and Routing",
+    "Fabrication and Industrial Works",
+    "Mechanical Fabrication",
+    "Engineering Design",
+    "Engineering Calculations",
+    "BIM Design",
+    "MEP BIM",
+    "Mechanical BIM",
+    "Scan-to-BIM",
+    "Point Cloud BIM Modelling",
+    "As-Built BIM Modelling",
+    "2D Drafting",
+    "Mechanical Drafting",
+    "Shop Drawings",
+    "Working Drawings",
+    "As-Built Drawings",
+    "HVAC Engineering",
+    "HVAC and Building Services",
+    "Heating and Cooling Load Calculations",
+    "Smoke Extraction and Pressurisation",
     "BMS and Commissioning",
+    "Building Management Systems",
+    "Testing and Commissioning Support",
   ],
-  authors: [{ name: "Mechron Engineers", url: "https://mechronengineers.com" }],
+  authors: [{ name: "Mechron Engineers", url: SITE_URL }],
   creator: "Mechron Engineers",
   publisher: "Mechron Engineers",
   alternates: {
-    canonical: "https://mechronengineers.com",
+    canonical: SITE_URL,
   },
   robots: {
     index: true,
@@ -61,8 +81,8 @@ export const metadata: Metadata = {
     title:
       "Mechron Engineers | Engineering the Systems That Power Industry",
     description:
-      "Mechanical engineering, industrial design, fabrication, oil & gas support, BIM modelling, and building services project execution.",
-    url: "https://mechronengineers.com",
+      "Mechanical engineering, oil & gas engineering, fabrication, engineering design, BIM & Scan-to-BIM, 2D drafting, HVAC, piping, and BMS commissioning.",
+    url: SITE_URL,
     siteName: "Mechron Engineers",
     locale: "en_US",
     type: "website",
@@ -77,48 +97,14 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mechron Engineers | Mechanical & Industrial Engineering Services",
+    title: "Mechron Engineers | Mechanical, Oil & Gas, Fabrication & BIM",
     description:
-      "Mechanical engineering, industrial design, fabrication, oil & gas support, BIM, and building services.",
+      "Mechanical engineering, industrial design, fabrication, oil & gas support, BIM modelling, HVAC, piping, and BMS commissioning.",
     images: ["/images/hero-refinery.webp"],
   },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://mechronengineers.com/#organization",
-      name: "Mechron Engineers",
-      url: "https://mechronengineers.com",
-      logo: "https://mechronengineers.com/mechron-logo.png",
-      description:
-        "Engineering and project-services company focused on mechanical engineering, industrial works, engineering design, fabrication, oil & gas engineering, BIM, and building services.",
-      knowsAbout: [
-        "Mechanical Engineering",
-        "Oil & Gas Engineering",
-        "Fabrication & Industrial Works",
-        "Engineering Design",
-        "BIM Design",
-        "Scan-to-BIM",
-        "2D Drafting",
-        "HVAC & Building Services",
-        "Piping Engineering",
-        "BMS & Commissioning",
-      ],
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://mechronengineers.com/#website",
-      url: "https://mechronengineers.com",
-      name: "Mechron Engineers",
-      publisher: {
-        "@id": "https://mechronengineers.com/#organization",
-      },
-    },
-  ],
-};
+const jsonLd = buildOrganizationGraph();
 
 export default function RootLayout({
   children,

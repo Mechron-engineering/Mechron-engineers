@@ -4,15 +4,35 @@ import Link from "next/link";
 import { ArrowRight, ShieldCheck, Layers, Wrench, FileText } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import { SectionFadeIn } from "@/components/MotionPrimitives";
+import { buildBreadcrumbSchema, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "About Us",
+  title: "About Us | Mechanical & Industrial Engineering Company",
   description:
-    "Learn about Mechron Engineers—our engineering overview, practical approach, vision, mission, core values, and multidisciplinary technical capabilities.",
+    "Learn about Mechron Engineers—our engineering overview, practical approach, vision, mission, core values, and multidisciplinary mechanical, BIM, piping, HVAC, and fabrication capabilities.",
+  keywords: [
+    "About Mechron Engineers",
+    "Mechanical Engineering Company",
+    "Industrial Engineering Services",
+    "Engineering Design and Execution",
+    "MEP BIM and HVAC Engineering",
+  ],
   alternates: {
-    canonical: "https://mechronengineers.com/about",
+    canonical: `${SITE_URL}/about`,
+  },
+  openGraph: {
+    title: "About Mechron Engineers",
+    description:
+      "Practical engineering and dependable technical delivery across mechanical, oil & gas, fabrication, BIM, and building services.",
+    url: `${SITE_URL}/about`,
+    images: ["/images/about-site.webp"],
   },
 };
+
+const breadcrumbSchema = buildBreadcrumbSchema([
+  { name: "Home", path: "/" },
+  { name: "About Us", path: "/about" },
+]);
 
 const values = [
   {
@@ -83,6 +103,10 @@ const capabilitiesMatrix = [
 export default function AboutPage() {
   return (
     <div className="bg-surface">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <PageHeader
         eyebrow="About Mechron Engineers"
         title="Practical Engineering."

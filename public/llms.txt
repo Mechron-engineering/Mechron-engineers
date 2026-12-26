@@ -1,0 +1,39 @@
+# Mechron Engineers
+
+> Mechron Engineers (https://mechronengineers.com) is an engineering and project-services company focused on mechanical engineering, industrial requirements, engineering design, fabrication, oil & gas-related services, BIM modelling, and building services.
+
+## Contact
+- Website: https://mechronengineers.com
+- Phone: +91 98914 46181
+- Email: info@mechronengineers.com
+- Contact Page: https://mechronengineers.com/contact
+
+## Core Engineering Services
+- **Mechanical Engineering** (https://mechronengineers.com/services#mechanical-engineering): Mechanical engineering works, mechanical system design, mechanical layouts, equipment-related engineering, technical drawings, mechanical installation support, engineering documentation.
+- **Oil & Gas Engineering** (https://mechronengineers.com/services#oil-gas-engineering): Oil & gas engineering design, mechanical engineering support, piping design and coordination, industrial project support, fabrication-related engineering, technical documentation, site execution support.
+- **Fabrication & Industrial Works** (https://mechronengineers.com/services#fabrication-industrial): Fabrication services, mechanical fabrication, industrial fabrication-related works, fabrication drawing support, mechanical assemblies, installation coordination, project-related industrial works.
+- **Engineering Design** (https://mechronengineers.com/services#engineering-design): Mechanical design, engineering calculations, technical layouts, equipment layouts, design development, engineering documentation, technical coordination.
+- **BIM Design** (https://mechronengineers.com/services#bim-design): Building Information Modelling, mechanical BIM, MEP BIM, model development, model coordination, BIM documentation.
+- **Scan-to-BIM** (https://mechronengineers.com/services#scan-to-bim): Existing-condition modelling, point-cloud-based modelling, as-built BIM modelling, digital model development, model coordination.
+- **2D Drafting** (https://mechronengineers.com/services#2d-drafting): 2D engineering drawings, mechanical drafting, HVAC layouts, piping layouts, shop drawings, working drawings, as-built drawings, technical drawing revisions.
+- **HVAC & Building Services** (https://mechronengineers.com/services#hvac-building-services): Heating and cooling load calculations, ventilation, pressurisation, smoke extraction, ducting layouts, HVAC piping layouts, HVAC design and drafting, technical coordination.
+- **Piping Engineering** (https://mechronengineers.com/services#piping-engineering): Piping layouts, piping routing, technical drawings, mechanical piping support, installation coordination, testing and commissioning support.
+- **BMS & Commissioning** (https://mechronengineers.com/services#bms-commissioning): Building Management Systems, HVAC controls coordination, BMS documentation, equipment monitoring requirements, system integration coordination, testing and commissioning support.
+
+## Industries Served
+- Oil & Gas (https://mechronengineers.com/industries#oil-gas)
+- Petrochemical (https://mechronengineers.com/industries#petrochemical)
+- Industrial Manufacturing (https://mechronengineers.com/industries#industrial-manufacturing)
+- Infrastructure (https://mechronengineers.com/industries#infrastructure)
+- Commercial Buildings (https://mechronengineers.com/industries#commercial-buildings)
+- Healthcare (https://mechronengineers.com/industries#healthcare)
+- Hospitality (https://mechronengineers.com/industries#hospitality)
+- Residential Developments (https://mechronengineers.com/industries#residential-developments)
+
+## Key Pages
+- Home: https://mechronengineers.com/
+- About Us: https://mechronengineers.com/about
+- Services: https://mechronengineers.com/services
+- Industries: https://mechronengineers.com/industries
+- Projects & Experience: https://mechronengineers.com/projects
+- Contact Us: https://mechronengineers.com/contact

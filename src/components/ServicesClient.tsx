@@ -7,6 +7,7 @@ import { ArrowRight, Check } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import { SectionFadeIn } from "@/components/MotionPrimitives";
 import { allServices, ServiceItem } from "@/data/siteContent";
+import FaqSection from "@/components/FaqSection";
 
 const divisions: Array<"All" | ServiceItem["division"]> = [
   "All",
@@ -138,6 +139,8 @@ export default function ServicesClient() {
           })}
         </div>
       </section>
+
+      <FaqSection />
     </div>
   );
 }

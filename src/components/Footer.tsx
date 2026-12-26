@@ -25,7 +25,14 @@ export default function Footer() {
                   {contactPlaceholders.email}
                 </a>
               </p>
-              <p className="text-xs text-body/80">{contactPlaceholders.phone}</p>
+              <p>
+                <a
+                  href={contactPlaceholders.phoneHref}
+                  className="text-xs text-navy font-medium hover:text-electric transition-colors"
+                >
+                  {contactPlaceholders.phone}
+                </a>
+              </p>
               <p className="text-xs text-body/80">{contactPlaceholders.address}</p>
             </div>
           </div>

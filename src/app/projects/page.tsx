@@ -7,19 +7,42 @@ import {
   portfolioFrameworkScopes,
   teamPriorExperience,
 } from "@/data/siteContent";
+import { buildBreadcrumbSchema, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Projects & Experience",
+  title: "Projects & Experience | Portfolio Framework & Team Background",
   description:
-    "Explore Mechron Engineers' structured project portfolio framework and the prior individual engineering experience of our team across industrial and building sectors.",
+    "Explore Mechron Engineers' structured project portfolio framework and the prior individual engineering experience of our team across oil & gas, industrial piping, fabrication, BIM, Scan-to-BIM, and HVAC/BMS.",
+  keywords: [
+    "Mechron Engineers Projects",
+    "Mechanical Engineering Experience",
+    "Piping Engineering Package",
+    "Scan-to-BIM MEP Model",
+    "HVAC Shop Drawings BMS Coordination",
+  ],
   alternates: {
-    canonical: "https://mechronengineers.com/projects",
+    canonical: `${SITE_URL}/projects`,
+  },
+  openGraph: {
+    title: "Projects & Experience | Mechron Engineers",
+    description:
+      "Transparent portfolio structure and team engineering background across industrial and building services sectors.",
+    url: `${SITE_URL}/projects`,
   },
 };
+
+const breadcrumbSchema = buildBreadcrumbSchema([
+  { name: "Home", path: "/" },
+  { name: "Projects & Experience", path: "/projects" },
+]);
 
 export default function ProjectsPage() {
   return (
     <div className="bg-surface">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <PageHeader
         eyebrow="Track Record & Capability Structure"
         title="Projects &"

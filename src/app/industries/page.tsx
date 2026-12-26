@@ -5,15 +5,38 @@ import { ArrowRight } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import { SectionFadeIn } from "@/components/MotionPrimitives";
 import { industriesServed } from "@/data/siteContent";
+import { buildBreadcrumbSchema, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Industries Served",
+  title: "Industries Served | Oil & Gas, Petrochemical, Manufacturing & MEP",
   description:
-    "Discover how Mechron Engineers applies mechanical engineering, piping, fabrication support, BIM, and HVAC/BMS coordination across industrial and building sectors.",
+    "Discover how Mechron Engineers applies mechanical engineering, piping, fabrication support, BIM, and HVAC/BMS coordination across Oil & Gas, Petrochemical, Industrial Manufacturing, Infrastructure, Commercial Buildings, Healthcare, Hospitality, and Residential Developments.",
+  keywords: [
+    "Oil and Gas Engineering Services",
+    "Petrochemical Piping Engineering",
+    "Industrial Manufacturing Mechanical Works",
+    "Infrastructure MEP BIM",
+    "Commercial Building HVAC Engineering",
+    "Healthcare Hospital Ventilation Pressurisation",
+    "Hospitality HVAC BMS Integration",
+    "Residential MEP Shop Drawings",
+  ],
   alternates: {
-    canonical: "https://mechronengineers.com/industries",
+    canonical: `${SITE_URL}/industries`,
+  },
+  openGraph: {
+    title: "Industries Served | Mechron Engineers",
+    description:
+      "Engineering and building services solutions tailored to Oil & Gas, Petrochemical, Manufacturing, Infrastructure, Commercial, Healthcare, Hospitality, and Residential sectors.",
+    url: `${SITE_URL}/industries`,
+    images: ["/images/industry-oil-gas.webp"],
   },
 };
+
+const breadcrumbSchema = buildBreadcrumbSchema([
+  { name: "Home", path: "/" },
+  { name: "Industries", path: "/industries" },
+]);
 
 export default function IndustriesPage() {
   const industrialSectors = industriesServed.filter(
@@ -25,6 +48,10 @@ export default function IndustriesPage() {
 
   return (
     <div className="bg-surface">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <PageHeader
         eyebrow="Sector Capabilities"
         title="Industries"

@@ -435,13 +435,21 @@ export default function HomePage() {
               Share your engineering requirements, drawings, or BOQ scope with
               Mechron Engineers for a structured technical evaluation.
             </p>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-3 bg-surface text-navy text-xs font-bold py-4 px-10 rounded-full uppercase tracking-[0.18em] hover:bg-electric hover:text-surface transition-colors"
-            >
-              <span>Contact Us</span>
-              <ArrowRight size={15} />
-            </Link>
+            <div className="flex flex-wrap items-center justify-center gap-6">
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-3 bg-surface text-navy text-xs font-bold py-4 px-10 rounded-full uppercase tracking-[0.18em] hover:bg-electric hover:text-surface transition-colors"
+              >
+                <span>Contact Us</span>
+                <ArrowRight size={15} />
+              </Link>
+              <a
+                href="tel:+919891446181"
+                className="inline-flex items-center gap-2 border border-white/30 text-white text-xs font-bold py-4 px-8 rounded-full uppercase tracking-[0.16em] hover:bg-white hover:text-navy transition-colors"
+              >
+                <span>Call +91 98914 46181</span>
+              </a>
+            </div>
           </SectionFadeIn>
         </div>
       </section>

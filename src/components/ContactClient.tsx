@@ -534,11 +534,14 @@ function ContactFormInner() {
                   <Phone size={17} className="text-electric shrink-0 mt-0.5" />
                   <div>
                     <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-white/60 mb-1">
-                      Phone (Editable Placeholder)
+                      Phone
                     </p>
-                    <p className="text-white/90 font-light">
+                    <a
+                      href={contactPlaceholders.phoneHref}
+                      className="text-white hover:text-electric transition-colors font-light"
+                    >
                       {contactPlaceholders.phone}
-                    </p>
+                    </a>
                   </div>
                 </div>
 
